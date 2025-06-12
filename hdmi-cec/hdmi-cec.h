@@ -51,8 +51,6 @@
 #define false	0
 #endif
 
-typedef unsigned char bool;
-
 /*!
  * Enumeration of device type.
  */
