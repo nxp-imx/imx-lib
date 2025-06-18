@@ -25,6 +25,7 @@
 #ifndef __ASM_ARCH_IPU_H__
 #define __ASM_ARCH_IPU_H__
 
+#include <stdbool.h>
 #include <linux/types.h>
 #include <linux/videodev2.h>
 #ifdef __KERNEL__
