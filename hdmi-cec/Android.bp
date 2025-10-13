@@ -28,6 +28,7 @@ bootstrap_go_package {
     pkgPath: "android/soong/vendor/nxp-opensource/imx-lib/hdmi-cec",
     deps: [
         "blueprint",
+        "blueprint-proptools",
         "blueprint-pathtools",
         "soong",
         "soong-android",
